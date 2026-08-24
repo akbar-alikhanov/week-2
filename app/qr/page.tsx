@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description: "QR code linking to the Kamolon Osh digital menu.",
 };
 
-const SITE_URL = "https://kamolon-osh-menu.vercel.app";
+const SITE_URL = "https://week-2-pink.vercel.app";
 
 export default function QrPage() {
   return (
