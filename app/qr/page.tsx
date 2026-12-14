@@ -6,7 +6,8 @@ export const metadata: Metadata = {
   description: "QR code linking to the Kamolon Osh digital menu.",
 };
 
-const SITE_URL = "https://kamolon-osh.vercel.app";
+const SITE_URL = "https://akbar-alikhanov.github.io/week-2";
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 export default function QrPage() {
   return (
@@ -20,7 +21,7 @@ export default function QrPage() {
 
       <div className="mt-8 rounded-3xl bg-cream-100 p-6 shadow-xl">
         <Image
-          src="/qr-menu.png"
+          src={`${basePath}/qr-menu.png`}
           alt="QR code to the Kamolon Osh digital menu"
           width={320}
           height={320}

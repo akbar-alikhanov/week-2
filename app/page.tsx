@@ -1,12 +1,14 @@
 import Image from "next/image";
 import Link from "next/link";
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 export default function Home() {
   return (
     <main className="flex min-h-screen flex-col bg-cream-100 lg:flex-row">
       <div className="relative aspect-[4/5] w-full max-h-[62vh] overflow-hidden lg:aspect-auto lg:h-auto lg:max-h-none lg:w-1/2">
         <Image
-          src="/hero.jpg"
+          src={`${basePath}/hero.jpg`}
           alt="Kamolon Osh — Uzbek pilaf restaurant"
           fill
           priority
@@ -28,7 +30,7 @@ export default function Home() {
         </p>
 
         <a
-          href="/menu.pdf"
+          href={`${basePath}/menu.pdf`}
           target="_blank"
           rel="noopener noreferrer"
           className="mt-8 flex w-full max-w-xs items-center justify-center gap-2 rounded-full bg-amber-500 px-8 py-4 text-lg font-semibold text-cream-100 shadow-lg shadow-wood-900/20 transition-colors hover:bg-amber-400 active:scale-[0.98]"
@@ -56,7 +58,7 @@ export default function Home() {
         </a>
 
         <a
-          href="/menu.pdf"
+          href={`${basePath}/menu.pdf`}
           download
           className="mt-4 text-sm font-medium text-wood-700 underline underline-offset-4 hover:text-wood-900"
         >
