@@ -1,16 +1,7 @@
 import type { NextConfig } from "next";
 
-const basePath = "/week-2";
-
 const nextConfig: NextConfig = {
-  output: "export",
-  basePath,
-  images: {
-    unoptimized: true,
-  },
-  env: {
-    NEXT_PUBLIC_BASE_PATH: basePath,
-  },
+  /* config options here */
 };
 
 export default nextConfig;
